@@ -2,8 +2,6 @@
 
 A Google Colab Jupyter Notebook for cross-referencing Columbia University and Barnard College trustees, institutional filings, and public contracting records against surveillance, defense, and ed-tech watchlists.
 
-> **Note:** The pasted JSON of `Untitled0.ipynb` is truncated at the end inside `run_littlesis()`, and there is no download/export block at the bottom of the final all-in-one cell.
-
 ## What the Notebook Does
 
 The notebook contains two workflows:
